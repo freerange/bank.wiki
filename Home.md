@@ -113,13 +113,17 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 
 * Provides online banking functionality for a bunch of credit unions, including London Community CU which James has applied to join.
 * Their services are hosted on `securecuserver.co.uk` and you can see a list of their customers by searching Google for [site:securecuserver.co.uk](https://www.google.co.uk/search?q=site%3Asecurecuserver.co.uk).
-* UKCU suggest that their [Curtains](http://www.kesho.co.uk/software-curtains.php) application costs £10K plus an annual maintenance fee.
+* UKCU suggest that their [Curtains](http://www.kesho.co.uk/software-curtains.php) application costs £10K+ plus an annual maintenance fee.
 
 [Fern Software](http://www.fernsoftware.com/)
 
 * UKCU mention their [Abacus](http://www.fernsoftware.com/products/abacus-oneworld.aspx) application.
-* UKCU suggest it costs £16K plus an annual maintenance fee.
+* UKCU suggest it costs £16K+ plus an annual maintenance fee.
 
+[Electronic Channel Financial Services](http://e-cfs.net/content.asp?contentid=608)
+
+* UKCU mention their back-office [Conaccess](http://e-cfs.net/content.asp?contentid=608) and front-office [FOCUS](http://e-cfs.net/content.asp?contentid=611) applications.
+* UKCU suggest that these cost £5K+ and £8K+ respectively plus an annual maintenance fee.
 
 ## Questions
 
