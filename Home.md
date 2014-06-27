@@ -28,6 +28,11 @@ We think that a credit union must first register itself as an [Industrial & Prov
 
 A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1245) can only lend up to £15K per member, but a [version 2 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1246) has no such restriction.
 
+## Common bond
+
+[ONS Standard Occupational Classification (SOC) Hierarchy](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/ONS_SOC_hierarchy_view.html)
+
+
 ## Credit union fees
 
 ### Initial
