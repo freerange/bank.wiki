@@ -93,3 +93,7 @@ This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers loss
 
 * Provides online banking functionality for a bunch of credit unions, including London Community CU which James has applied to join.
 * Their services are hosted on `securecuserver.co.uk` and you can see a list of their customers by searching Google for [site:securecuserver.co.uk](https://www.google.co.uk/search?q=site%3Asecurecuserver.co.uk).
+
+## Questions
+
+* Why are some credit unions set-up as limited companies?
