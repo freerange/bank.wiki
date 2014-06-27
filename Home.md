@@ -3,7 +3,7 @@
 * [UK Credit Unions](http://www.ukcu.coop/)
 * [Credit Union Development Agency](http://www.netcuda.org.uk/)
 
-* [[Bank of England]]
+* [Bank of England](http://www.bankofengland.co.uk/)
 * [[Financial Conduct Authority]]
 * [[Prudential Regulation Authority]]
 * [[Financial Services Compensation Scheme]]
