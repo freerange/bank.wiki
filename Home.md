@@ -33,6 +33,12 @@ It's not clear, but we _think_ that a credit union must first register itself as
 
 [New Firm Authorisation - Credit Union Applications](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/creditunion.aspx)
 
+#### Requirements
+
+* Minimum of 21 like minded people
+* [Minimum initial capital](http://fshandbook.info/FS/html/handbook/CREDS/5/3) of £10K - this needs to be in 
+the form of grants or donations, it can't include members deposits.
+
 ### Difference between v1 and v2
 
 A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1245) can only lend up to £15K per member, but a [version 2 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1246) has no such restriction.
