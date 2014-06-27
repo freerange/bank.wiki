@@ -92,6 +92,10 @@ There seems to be a "first year" discount and I think you only pay pro-rata if y
 
 This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers losses caused by dishonest employees. UKCU suggest that the minimum annual premium would be about £183.
 
+##### Data protection registration
+
+The [cost of your data protection registration](http://ico.org.uk/for_organisations/data_protection/registration/cost) depends on your size and turnover, but for most businesses it costs £35. You'll only need to pay £500 if you have: a turnover of £25.9M and more than 249 members of staff or if you are a public authority with more than 249 members of staff.
+
 ### Software providers
 
 [Progress Credit Union Centre](http://progress.ie/)
