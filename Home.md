@@ -16,7 +16,7 @@
 
 ## Industrial & Provident Society
 
-We think that a credit union must first register itself as an [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society). To qualify for registration, a society must:
+It's not clear, but we _think_ that a credit union must first [register itself](http://www.fca.org.uk/firms/firm-types/mutual-societies/industrial) as an [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society). To qualify for registration, a society must:
 
 * have at least 3 members
 * carry on an industry, business or trade
