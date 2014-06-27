@@ -90,7 +90,7 @@ There seems to be a "first year" discount and I think you only pay pro-rata if y
 
 ##### Fidelity bond insurance
 
-This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers losses caused by dishonest employees. UKCU suggest that the minimum annual premium would be about £183.
+This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers losses caused by dishonest employees. UKCU offer a policy and suggest that the minimum annual premium would be about £183.
 
 ##### Data protection registration
 
