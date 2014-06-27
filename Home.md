@@ -21,8 +21,8 @@ It's not clear, but we _think_ that a credit union must first register itself as
 * have at least 3 members
 * carry on an industry, business or trade
 * be either a "bona fide cooperative" society or a society acting for the "benefit of the community":
-  * Bona fide cooperative - trades for mutual benefit of members (think this is what we want) - judged with reference to the co-operative principles
-  * Benefit of the community - trades for benefit of wider community i.e. not just members - judged with reference to charity law
+  * *Bona fide cooperative* - trades for mutual benefit of members (think this is what we want) - judged with reference to the co-operative principles
+  * *Benefit of the community* - trades for benefit of wider community i.e. not just members - judged with reference to charity law
 
 * [Registering if you are an industrial and provident society](http://www.fca.org.uk/firms/firm-types/mutual-societies/industrial)
 * [Registering if you are a credit union](http://www.fca.org.uk/firms/firm-types/mutual-societies/credit-unions)
