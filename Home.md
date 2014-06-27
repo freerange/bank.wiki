@@ -41,7 +41,7 @@ A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glos
 
 [ONS Standard Occupational Classification (SOC) Hierarchy](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/ONS_SOC_hierarchy_view.html)
 
-### Fees
+### Fees and costs
 
 ### Initial
 
@@ -59,3 +59,6 @@ The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates
 
 There seems to be a "first year" discount and I think you only pay pro-rata if you join part way through a financial year. It's quite hard to get a feel for the kind of fees that a very small credit union would pay, but it looks as if the absolute minimum would be in the order of £200.
 
+#### Fidelity bond insurance
+
+This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers losses caused by dishonest employees. UKCU suggest that the minimum annual premium would be about £183.
