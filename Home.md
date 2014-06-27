@@ -4,8 +4,20 @@
 * [Credit Union Development Agency](http://www.netcuda.org.uk/)
 
 * [Bank of England](http://www.bankofengland.co.uk/)
-* [[Financial Conduct Authority]]
-* [[Prudential Regulation Authority]]
-* [[Financial Services Compensation Scheme]]
-* [[Financial Ombudsman Service]]
+* [Financial Conduct Authority](http://www.fca.org.uk/)
+* [Prudential Regulation Authority](http://www.bankofengland.co.uk/pra/)
+* [Money Advice Service](https://www.moneyadviceservice.org.uk/)
+* [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
+* [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
 
+## Fees
+
+The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates:
+
+* FCA Periodic Fee
+* PRA Periodic Fee
+* Money Advice Service Periodic Fee
+* FSCS Levy
+* FOS Levy
+
+There seems to be a "first year" discount and I think you only pay pro-rata if you join part way through a financial year. It's quite hard to get a feel for the kind of fees that a very small credit union would pay, but it looks as if the absolute minimum would be in the order of £200.
