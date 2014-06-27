@@ -6,6 +6,7 @@
 ## Thursday 27th June
 
 * JM investigating becoming an IPS.
+* JM found a number of (what appear to be) alternatives to ABCUL.
 * CR trying to understand the various ways in which money can be transferred between banks.
 
 ## Wednesday 26th June
