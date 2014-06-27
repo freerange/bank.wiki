@@ -1,7 +1,4 @@
-* [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
-* [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?); provides model rules
-* [UK Credit Unions](http://www.ukcu.coop/)
-* [Credit Union Development Agency](http://www.netcuda.org.uk/)
+## Government Agencies
 
 * [Bank of England](http://www.bankofengland.co.uk/)
 * [Financial Conduct Authority](http://www.fca.org.uk/)
@@ -10,7 +7,14 @@
 * [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
 * [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
 
-## Fees
+## Credit Union Associations
+
+* [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
+* [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?); provides model rules
+* [UK Credit Unions](http://www.ukcu.coop/)
+* [Credit Union Development Agency](http://www.netcuda.org.uk/)
+
+## Credit Union Fees
 
 The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates:
 
