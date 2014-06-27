@@ -1,4 +1,4 @@
-## Government Agencies
+## Government agencies
 
 * [Bank of England](http://www.bankofengland.co.uk/)
 * [Financial Conduct Authority](http://www.fca.org.uk/)
@@ -7,14 +7,28 @@
 * [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
 * [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
 
-## Credit Union Associations
+## Credit union associations
 
 * [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
 * [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?); provides model rules
 * [UK Credit Unions](http://www.ukcu.coop/)
 * [Credit Union Development Agency](http://www.netcuda.org.uk/)
 
-## Credit Union Fees
+## Industrial & Provident Society
+
+We think that a credit union must first register itself as an [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society). To qualify for registration, a society must:
+
+* have at least 3 members
+* carry on an industry, business or trade
+* be either a "bona fide cooperative" society or a society acting for the "benefit of the community":
+  * Bona fide cooperative - trades for mutual benefit of members (think this is what we want) - judged with reference to the co-operative principles
+  * Benefit of the community - trades for benefit of wider community i.e. not just members - judged with reference to charity law
+
+## Credit union version 1 vs version 2
+
+A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1245) can only lend up to £15K per member, but a [version 2 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1246) has no such restriction.
+
+## Credit union fees
 
 The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates:
 
@@ -25,3 +39,4 @@ The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates
 * FOS Levy
 
 There seems to be a "first year" discount and I think you only pay pro-rata if you join part way through a financial year. It's quite hard to get a feel for the kind of fees that a very small credit union would pay, but it looks as if the absolute minimum would be in the order of £200.
+
