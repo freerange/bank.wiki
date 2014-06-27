@@ -5,6 +5,7 @@
 * CR added some notes about going through the PRA credit union application form.
 * CR/JM chatted about how we were getting on and whether it's sensible to continue.
 * JM reminded us of the chat we had with [Josef Davies-Coates](http://uniteddiversity.coop/about/who/founding-directors/josef-davies-coates/) in the past.
+* JM heard back about his credit union.
 
 ## Thursday 27th June
 
