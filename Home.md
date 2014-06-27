@@ -33,6 +33,18 @@ It's not clear, but we _think_ that a credit union must first register itself as
 
 [New Firm Authorisation - Credit Union Applications](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/creditunion.aspx)
 
+#### Questions/comments about the application form
+
+* What is an applicant firm?
+* How much would an accountant/auditor cost?
+* Could we borrow aspects of Makeshift's business plan to form the basis of our own?
+* What's the minimum org chart we can get away with?
+  * NOTE. It states that a single person can perform multiple roles
+* IT Systems - What are the money laundering and data protection requirements?
+* Insurance - How much would we expect to pay?
+* Should we consider grants in order to help start the credit union?
+* We're up to section 8.1, policies and procedures.
+
 #### Requirements
 
 * Minimum of 21 like minded people
