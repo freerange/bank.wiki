@@ -16,7 +16,7 @@
 
 ## Industrial & Provident Society
 
-It's not clear, but we _think_ that a credit union must first [register itself](http://www.fca.org.uk/firms/firm-types/mutual-societies/industrial) as an [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society). To qualify for registration, a society must:
+It's not clear, but we _think_ that a credit union must first register itself as an [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society). To qualify for registration, a society must:
 
 * have at least 3 members
 * carry on an industry, business or trade
@@ -24,9 +24,16 @@ It's not clear, but we _think_ that a credit union must first [register itself](
   * Bona fide cooperative - trades for mutual benefit of members (think this is what we want) - judged with reference to the co-operative principles
   * Benefit of the community - trades for benefit of wider community i.e. not just members - judged with reference to charity law
 
+* [Registering if you are an industrial and provident society](http://www.fca.org.uk/firms/firm-types/mutual-societies/industrial)
+* [Registering if you are a credit union](http://www.fca.org.uk/firms/firm-types/mutual-societies/credit-unions)
+
 ## Credit Union
 
-### Different between v1 and v2
+### Registration/authorisation
+
+[New Firm Authorisation - Credit Union Applications](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/creditunion.aspx)
+
+### Difference between v1 and v2
 
 A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1245) can only lend up to £15K per member, but a [version 2 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1246) has no such restriction.
 
