@@ -49,11 +49,11 @@ A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glos
 
 ### Fees and costs
 
-### Initial
+#### Initial
 
 [New credit union authorisation fees](http://fshandbook.info/FS/html/handbook/FEES/3/Annex1) - £300 for a v1 credit union; £1,800 for v2 credit union.
 
-### Recurring
+#### Recurring
 
 The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates:
 
@@ -65,6 +65,19 @@ The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates
 
 There seems to be a "first year" discount and I think you only pay pro-rata if you join part way through a financial year. It's quite hard to get a feel for the kind of fees that a very small credit union would pay, but it looks as if the absolute minimum would be in the order of £200.
 
-#### Fidelity bond insurance
+##### Fidelity bond insurance
 
 This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers losses caused by dishonest employees. UKCU suggest that the minimum annual premium would be about £183.
+
+### Software providers
+
+[Progress Credit Union Centre](http://progress.ie/)
+
+* Provides online banking functionality for a bunch of credit unions, including London Capital CU which Chris has applied to join.
+* Their services are hosted on `securecu.co.uk` and you can see a list of their customers by searching Google for [site:securecu.co.uk](https://www.google.co.uk/search?q=site%3Asecurecu.co.uk).
+* They have a [deal with ABCUL](https://secure.progress.ie/secure.asp?section=80) whereby ABCUL members can sign up for Progress' online banking service.
+
+[Kesho Systems](http://www.kesho.co.uk/)
+
+* Provides online banking functionality for a bunch of credit unions, including London Community CU which James has applied to join.
+* Their services are hosted on `securecuserver.co.uk` and you can see a list of their customers by searching Google for [site:securecuserver.co.uk](https://www.google.co.uk/search?q=site%3Asecurecuserver.co.uk).
