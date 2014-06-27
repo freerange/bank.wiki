@@ -10,9 +10,11 @@
 ## Credit union associations
 
 * [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
-* [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?); provides model rules
+* [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?)
 * [UK Credit Unions](http://www.ukcu.coop/)
 * [Credit Union Development Agency](http://www.netcuda.org.uk/)
+
+These associations are all able to provide a set of "model rules".
 
 ## Industrial & Provident Society
 
