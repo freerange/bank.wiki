@@ -27,6 +27,17 @@ It's not clear, but we _think_ that a credit union must first register itself as
 * [Registering if you are an industrial and provident society](http://www.fca.org.uk/firms/firm-types/mutual-societies/industrial)
 * [Registering if you are a credit union](http://www.fca.org.uk/firms/firm-types/mutual-societies/credit-unions)
 
+### Fees
+
+The registration fee depend on how close your rules are to some existing "model rules".
+
+Number of Amendments|Registration Fee
+-------------------------------------
+0                   | £40
+1-6                 | £120
+7-10                | £350
+>10 (or new model)  | £950
+
 ## Credit Union
 
 ### Registration/authorisation
