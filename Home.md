@@ -30,6 +30,12 @@ A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glos
 
 ## Credit union fees
 
+### Setup
+
+[New credit union authorisation fees](http://fshandbook.info/FS/html/handbook/FEES/3/Annex1) - £300 for a v1 credit union; £1,800 for v2 credit union.
+
+### Recurring
+
 The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates:
 
 * FCA Periodic Fee
