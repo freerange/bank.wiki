@@ -96,6 +96,11 @@ This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers loss
 
 The [cost of your data protection registration](http://ico.org.uk/for_organisations/data_protection/registration/cost) depends on your size and turnover, but for most businesses it costs £35. You'll only need to pay £500 if you have: a turnover of £25.9M and more than 249 members of staff or if you are a public authority with more than 249 members of staff.
 
+##### Trade association
+
+* UKCU fees charge 75p per quarter per £1000 of shares and 25p per quarter per £1000 of loans.
+* Other trade bodies charge fees *per member*.
+
 ### Software providers
 
 [Progress Credit Union Centre](http://progress.ie/)
