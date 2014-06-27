@@ -24,16 +24,17 @@ It's not clear, but we _think_ that a credit union must first [register itself](
   * Bona fide cooperative - trades for mutual benefit of members (think this is what we want) - judged with reference to the co-operative principles
   * Benefit of the community - trades for benefit of wider community i.e. not just members - judged with reference to charity law
 
-## Credit union version 1 vs version 2
+## Credit Union
+
+### Different between v1 and v2
 
 A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1245) can only lend up to £15K per member, but a [version 2 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1246) has no such restriction.
 
-## Common bond
+### Common bond
 
 [ONS Standard Occupational Classification (SOC) Hierarchy](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/ONS_SOC_hierarchy_view.html)
 
-
-## Credit union fees
+### Fees
 
 ### Initial
 
