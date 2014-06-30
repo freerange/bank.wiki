@@ -1,22 +1,3 @@
-## Government websites
-
-* [Bank of England](http://www.bankofengland.co.uk/)
-* [Financial Conduct Authority](http://www.fca.org.uk/)
-* [Prudential Regulation Authority](http://www.bankofengland.co.uk/pra/)
-* [Money Advice Service](https://www.moneyadviceservice.org.uk/)
-* [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
-* [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
-* [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
-
-## Credit union associations
-
-* [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
-* [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?)
-* [UK Credit Unions](http://www.ukcu.coop/)
-* [Credit Union Development Agency](http://www.netcuda.org.uk/)
-
-These associations are all able to provide a set of "model rules".
-
 ## Industrial & Provident Society
 
 It's not clear, but we _think_ that a credit union must first register itself as an [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society). To qualify for registration, a society must:
@@ -131,3 +112,22 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 ## Questions
 
 * Why are some credit unions set-up as limited companies?
+
+## Credit union associations
+
+* [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
+* [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?)
+* [UK Credit Unions](http://www.ukcu.coop/)
+* [Credit Union Development Agency](http://www.netcuda.org.uk/)
+
+These associations are all able to provide a set of "model rules".
+
+## Government websites
+
+* [Bank of England](http://www.bankofengland.co.uk/)
+* [Financial Conduct Authority](http://www.fca.org.uk/)
+* [Prudential Regulation Authority](http://www.bankofengland.co.uk/pra/)
+* [Money Advice Service](https://www.moneyadviceservice.org.uk/)
+* [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
+* [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
+* [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
