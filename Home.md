@@ -1,4 +1,4 @@
-## Government agencies
+## Government websites
 
 * [Bank of England](http://www.bankofengland.co.uk/)
 * [Financial Conduct Authority](http://www.fca.org.uk/)
@@ -6,6 +6,7 @@
 * [Money Advice Service](https://www.moneyadviceservice.org.uk/)
 * [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
 * [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
+* [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
 
 ## Credit union associations
 
