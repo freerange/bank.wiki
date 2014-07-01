@@ -2,6 +2,9 @@
 
 * UKCU tell us you don't need to create an I&PS first. It seems as if registering a credit union is a superset of registering an I&PS.
 * Respond to various comments and tweets - many offering support.
+* JM/CR - Decided to focus on the project for at least another week.
+* JM/CR - Started Trello board.
+* JM/CR - Drafted a manifesto to try to help us keep focussed.
 
 ## Monday 30th June
 
