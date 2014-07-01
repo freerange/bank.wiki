@@ -3,7 +3,7 @@
 * Provide a good online banking experience
 * Operate a banking entity transparently and for the benefit of its members
 * Bring the benefits of open source software to the financial sector
-* Bring the benefits of agile software development to the financial sector
+* Bring the benefits of a lean/agile approach to the financial sector
 * Document our journey to make it possible for other people to follow the same path
 
 ## Why we might discontinue the project
