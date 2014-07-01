@@ -131,3 +131,11 @@ These associations are all able to provide a set of "model rules".
 * [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
 * [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
 * [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
+
+## Business plan ideas
+
+* Credit unions aren't necessarily well understood / looked down upon.
+* We can highlight the difference between traditional opaque banks and transparent credit unions.
+* We can offer a great online banking experience that focuses on fixing/improving some of the common problems we experience with traditional online banking apps.
+* We can offer our members/everyone access to the source code for the online banking software so that they can potentially fix problems/improve the software themselves.
+* We can appeal to/attract people in the software industry.
