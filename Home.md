@@ -131,6 +131,7 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 ## Questions
 
 * Why are some credit unions set-up as limited companies?
+* Why can't we create a new business account and have people pay money into that?
 
 ## Credit union associations
 
