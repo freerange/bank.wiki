@@ -1,7 +1,13 @@
+## Tuesday 1st July
+
+* UKCU tell us you don't need to create an I&PS first. It seems as if registering a credit union is a superset of registering an I&PS.
+* Respond to various comments and tweets - many offering support.
+
 ## Monday 30th June
 
 * CR spent most of the day working on switching us over to a new Linode instance so the credit union project took a backseat today.
 * CR can now login to Credit Union online but it doesn't show my balance of £10.
+* JM spent most of the day writing the day notes for Friday and the GFR week notes.
 
 ## Friday 28th June
 
