@@ -11,6 +11,7 @@
 * CR spent most of the day working on switching us over to a new Linode instance so the credit union project took a backseat today.
 * CR can now login to Credit Union online but it doesn't show my balance of £10.
 * JM spent most of the day writing the day notes for Friday and the GFR week notes.
+* JM started reading about alternatives to credit unions - friendly societies, building societies.
 
 ## Friday 28th June
 
