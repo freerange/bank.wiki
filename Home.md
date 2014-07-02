@@ -43,6 +43,28 @@ The registration fee depend on how close your rules are to some existing "model 
 
 ## Credit Union
 
+### Study group
+
+* Credit union precursor
+* Name the credit union (study group is known as the "XXX credit union study group")
+* Candidate common bond for credit union
+* Contact FCA to inform them of intention to setup CU
+  * "Firms" telephone number: 0845 606 9966
+  * FCA appoints a named contact to work through the process
+
+#### Fees
+
+* UKCU charge a one-off membership fee of £5 for a study group to join them as a "member"
+* ABCUL charge £50
+
+#### Training
+
+* UKCU offer training at a rate of £600 per day excluding travel & accommodation
+
+#### Model rules
+
+* UKCU will supply model rules once you are a member
+
 ### Registration/authorisation
 
 [New Firm Authorisation - Credit Union Applications](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/creditunion.aspx)
