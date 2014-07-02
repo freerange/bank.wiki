@@ -152,6 +152,32 @@ These associations are all able to provide a set of "model rules".
 * [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
 * [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
 
+## Co-operative bank Community directplus
+
+I phoned the Co-op to ask about their [Co-operatives Directplus][] account but was told that we'd want the [Community Directplus][] account for a credit union.
+
+A Community Directplus account offers:
+
+* Free banking if we have a turnover up to £1,000,000 and annual deposits of up to £100,000.
+* Credit interest on the account with more than £2000.
+* Free [business online banking].
+
+It currently takes about two weeks to open the account from the time the application is presented.
+
+If the free online banking software doesn't give us what we want then they also have the paid for Financial Director ([FD online][]). In addition to the functionality offered by business online banking, FD online also offers:
+
+* CHAPS payments (both UK and Euro)
+* foreign payments
+* secondary approval for payments
+* bespoke reports.
+
+Should we be interested, the FD online helpline is 08457 616616.
+
+[Co-operatives Directplus]: http://www.co-operativebank.co.uk/business/community/co-operatives-directplus
+[Community Directplus]: http://www.co-operativebank.co.uk/business/community/community-directplus
+[business online banking]: http://www.co-operativebank.co.uk/business/businessonlinebanking
+[FD online]: http://www.co-operativebank.co.uk/corporate/daytoday/fdonline
+
 ## Business plan ideas
 
 * Credit unions aren't necessarily well understood / looked down upon.
