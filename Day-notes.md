@@ -1,3 +1,7 @@
+## Wednesday 2nd July
+
+* Collected some information about the [Co-op's Community Directplus account](https://github.com/freerange/credit-union/wiki#co-operative-bank-community-directplus).
+
 ## Tuesday 1st July
 
 * UKCU tell us you don't need to create an I&PS first. It seems as if registering a credit union is a superset of registering an I&PS.
