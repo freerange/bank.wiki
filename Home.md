@@ -48,6 +48,7 @@ The registration fee depend on how close your rules are to some existing "model 
 * Credit union precursor
 * Name the credit union (study group is known as the "XXX credit union study group")
 * Candidate common bond for credit union
+* Access to a hidden "members' area" on association websites
 * Contact FCA to inform them of intention to setup CU
   * "Firms" telephone number: 0845 606 9966
   * FCA appoints a named contact to work through the process
