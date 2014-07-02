@@ -2,6 +2,8 @@
 
 * CR - Collected some information about the [Co-op's Community Directplus account][].
 * CR - Spoke to ABCUL about their [credit union current accounts].
+* JM - Asked UKCU about Study Groups and Credit Union Current Account
+* JM - Activated London Community CU account and registered and logged in to online banking
 
 [Co-op's Community Directplus account]: https://github.com/freerange/credit-union/wiki#co-operative-bank-community-directplus
 [credit union current accounts]: https://github.com/freerange/credit-union/wiki#abculs-credit-union-current-accounts
