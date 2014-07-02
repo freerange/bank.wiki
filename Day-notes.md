@@ -1,6 +1,7 @@
 ## Wednesday 2nd July
 
-* Collected some information about the [Co-op's Community Directplus account](https://github.com/freerange/credit-union/wiki#co-operative-bank-community-directplus).
+* CR - Collected some information about the [Co-op's Community Directplus account](https://github.com/freerange/credit-union/wiki#co-operative-bank-community-directplus).
+* CR - Spoke to ABCUL about their credit union current accounts.
 
 ## Tuesday 1st July
 
