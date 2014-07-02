@@ -178,6 +178,14 @@ Should we be interested, the FD online helpline is 08457 616616.
 [business online banking]: http://www.co-operativebank.co.uk/business/businessonlinebanking
 [FD online]: http://www.co-operativebank.co.uk/corporate/daytoday/fdonline
 
+## ABCUL's credit union current accounts
+
+* I couldn't get full information as we're not a member of ABCUL.
+* They use volume based pricing.
+* They use some of the Co-op bank's infrastructure to host/run the current accounts but they're not provided by the Co-op.
+* The cost of the current account and administration overheads mean that they're not viable for smaller credit unions.
+* It might be possible to offer current accounts if we have a lot of capital investment that we can use.
+
 ## Business plan ideas
 
 * Credit unions aren't necessarily well understood / looked down upon.
