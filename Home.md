@@ -201,6 +201,10 @@ Should we be interested, the FD online helpline is 08457 616616.
 [business online banking]: http://www.co-operativebank.co.uk/business/businessonlinebanking
 [FD online]: http://www.co-operativebank.co.uk/corporate/daytoday/fdonline
 
+## ABCUL's credit union prepaid cards
+
+* [Information on ABCUL's site](http://www.abcul.org/filegrab/documents/532aac8787db0de57afedc65795fda62/1the-credit-union-prepaid-card-summary.pdf)
+
 ## ABCUL's credit union current accounts
 
 * I couldn't get full information as we're not a member of ABCUL.
