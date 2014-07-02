@@ -185,6 +185,9 @@ Should we be interested, the FD online helpline is 08457 616616.
 * They use some of the Co-op bank's infrastructure to host/run the current accounts but they're not provided by the Co-op.
 * The cost of the current account and administration overheads mean that they're not viable for smaller credit unions.
 * It might be possible to offer current accounts if we have a lot of capital investment that we can use.
+* It's possible that the [Credit Union expansion project][] might lead to additional current accounts/similar products.
+
+[Credit Union expansion project]: https://www.gov.uk/government/news/credit-union-38-million-expansion-deal-signed
 
 ## Business plan ideas
 
