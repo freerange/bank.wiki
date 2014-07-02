@@ -210,6 +210,17 @@ Should we be interested, the FD online helpline is 08457 616616.
 * It might be possible to offer current accounts if we have a lot of capital investment that we can use.
 * It's possible that the [Credit Union expansion project][] might lead to additional current accounts/similar products.
 
+### Links
+
+* [ABCUL's credit union current account](http://www.abcul.coop/about/productsservices/cuca)
+* [ABCUL research paper on credit union current accounts, from 2008](http://www.abcul.coop/filegrab/documents/70087e83bc9b10f41468595df4f3c72f/abcul-current-account-report-23-november-final-edited.pdf)
+* [List of credit unions with current accounts, from 2009](http://www.legalbeagles.info/forums/showthread.php?15796-List-of-credit-unions-with-current-account-services)
+* From [Simpler financial products response from ABCUL](http://www.abcul.coop/filegrab/documents/f2643bdd24ca48550319716cf15eb873/hmt-simpler-financial-procucts-response-from-abcul.pdf)
+
+> The Credit Union Current Account (CUCA) provides a fully functional debit card facility to 
+members of the 25 credit unions that provide it. The system sits on the Co-operative Bank‟s 
+banking platform and is centrally administered by ABCUL. 
+
 [Credit Union expansion project]: https://www.gov.uk/government/news/credit-union-38-million-expansion-deal-signed
 
 ## Business plan ideas
