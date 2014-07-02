@@ -6,7 +6,7 @@
 * Bring the benefits of a lean/agile approach to the financial sector
 * Document our journey to make it possible for other people to follow the same path
 
-## Why we might discontinue the project
+## Reasons to stop
 
 * It's going to take too long
 * It's going to cost too much money
