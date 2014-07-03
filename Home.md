@@ -19,27 +19,12 @@
 
 ## Industrial & Provident Society
 
-It's not clear, but we _think_ that a credit union must first register itself as an [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society). To qualify for registration, a society must:
+Although a credit union is a type of [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society), there is no need to register as an IP&S separately. In general a I&PS must be either a "bona fide cooperative" society or a society acting for the "benefit of the community":
 
-* have at least 3 members
-* carry on an industry, business or trade
-* be either a "bona fide cooperative" society or a society acting for the "benefit of the community":
-  * *Bona fide cooperative* - trades for mutual benefit of members (think this is what we want) - judged with reference to the co-operative principles
-  * *Benefit of the community* - trades for benefit of wider community i.e. not just members - judged with reference to charity law
+* *Bona fide cooperative* - trades for mutual benefit of members (think this is what we want) - judged with reference to the co-operative principles
+* *Benefit of the community* - trades for benefit of wider community i.e. not just members - judged with reference to charity law
 
-* [Registering if you are an industrial and provident society](http://www.fca.org.uk/firms/firm-types/mutual-societies/industrial)
-* [Registering if you are a credit union](http://www.fca.org.uk/firms/firm-types/mutual-societies/credit-unions)
-
-### Fees
-
-The registration fee depend on how close your rules are to some existing "model rules".
-
-|Number of Amendments|Registration Fee|
-|--------------------|----------------|
-| 0                  | £40            |
-| 1-6                | £120           |
-| 7-10               | £350           |
-| >10 (or new model) | £950           |
+A credit union will be of the "bona fide cooperative" type.
 
 ## Credit Union
 
