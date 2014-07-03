@@ -15,6 +15,7 @@
   * moved/deleted content from our Google Doc
   * extracted credit-union-specific content into its own page
   * explained what bank-like entities we've considered
+* CR - Registered for BACS transfer functionality from my credit union account to my bank account
 
 ## Wednesday 2nd July
 
