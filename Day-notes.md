@@ -5,6 +5,7 @@
   * Need to physically validate identity in order to take out loan or transfer money to external bank account
   * Need to phone them again to give them some "secure personal information" (a name, word or date that is special to me)
   * Standing Order Mandate form which allows me to ask my bank to make regular payments *into* my CU account
+* JM - asked UKCU about what current account facilities it's possible for a credit union to offer if they do *not* operate the CU Current Account
 
 ## Wednesday 2nd July
 
