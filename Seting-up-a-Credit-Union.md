@@ -1,4 +1,4 @@
-# Credit Union
+# Setting up a Credit Union
 
 ## Industrial & Provident Society
 
