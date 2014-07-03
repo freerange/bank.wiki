@@ -12,11 +12,6 @@
 * It's going to cost too much money
 * It's going to take too much of our time
 
-## Current goals
-
-* Assuming we can create a credit union, what banking functionality can we offer (direct debits? faster payments? etc)
-* Understand the real restrictions on setting up a credit union (e.g. does it really need to take two years? do we really need £10k in the bank?)
-
 ## Banking entities
 
 In order to provide a decent online banking experience, we think we need to offer basic "current account" facilities. This in turn means we need to be able to "accept deposits". According to the FCA and PRA the [definition of accepting deposits](http://fshandbook.info/FS/glossary-html/handbook/Glossary/A?definition=G3) is:
@@ -37,3 +32,9 @@ In order to provide a decent online banking experience, we think we need to offe
 * P2P Lender
 * Crowd-funding
 * Bank of Dave
+
+## Current goals
+
+* Assuming we can create a credit union, what banking functionality can we offer (direct debits? faster payments? etc)
+* Understand the real restrictions on setting up a credit union (e.g. does it really need to take two years? do we really need £10k in the bank?)
+
