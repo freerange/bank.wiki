@@ -17,9 +17,10 @@
 * Assuming we can create a credit union, what banking functionality can we offer (direct debits? faster payments? etc)
 * Understand the real restrictions on setting up a credit union (e.g. does it really need to take two years? do we really need £10k in the bank?)
 
+## Possible banking entities
+
 * Bank
 * Building Society
 * [[Credit Union]]
 * Friendly Society
 * P2P Lender
-
