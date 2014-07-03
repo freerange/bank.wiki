@@ -12,6 +12,9 @@
   * need to take application form, photo ID and proof of address to one of their 4 branches
 * JM - wiki gardening
   * repo rename `credit-union` -> `bank`
+  * moved/deleted content from our Google Doc
+  * extracted credit-union-specific content into its own page
+  * explained what bank-like entities we've considered
 
 ## Wednesday 2nd July
 
