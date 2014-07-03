@@ -53,7 +53,9 @@ A credit union will be of the "bona fide cooperative" type.
 
 ### Registration/authorisation
 
-[New Firm Authorisation - Credit Union Applications](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/creditunion.aspx)
+* [New Firm Authorisation - Credit Union Applications (PRA)](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/creditunion.aspx)
+* [Registering if you are a credit union (FCA)](http://www.fca.org.uk/firms/firm-types/mutual-societies/credit-unions)
+* [Do I need to be authorised](http://www.fca.org.uk/firms/about-authorisation/do-i-need-to-be-authorised)
 
 #### Questions/comments about the application form
 
