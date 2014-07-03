@@ -1,3 +1,11 @@
+## Thursday 3rd July
+
+* JM - received London Community CU "welcome pack"
+  * Generic sort code & account number with membership number as transaction reference (c.f. London Capital CU)
+  * Need to physically validate identity in order to take out loan or transfer money to external bank account
+  * Need to phone them again to give them some "secure personal information" (a name, word or date that is special to me)
+  * Standing Order Mandate form which allows me to ask my bank to make regular payments *into* my CU account
+
 ## Wednesday 2nd July
 
 * CR - Collected some information about the [Co-op's Community Directplus account][].
