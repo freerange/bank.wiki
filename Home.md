@@ -28,7 +28,7 @@ In order to provide a decent online banking experience, we think we need to offe
   * [[Seting up a Credit Union]]
   * Collaborate with an existing CU
   * Take-over an existing CU
-* Friendly Society
+* Friendly Society - not sure they can operate current accounts
 * Are there any others?
 
 ### Other
