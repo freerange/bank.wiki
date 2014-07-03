@@ -30,10 +30,10 @@ In order to provide a decent online banking experience, we think we need to offe
 * Bank
 * Building Society
 * [[Credit Union]]
-
-## Other
-
 * Friendly Society
+
+### Other
+
 * P2P Lender
 * Crowd-funding
 * Bank of Dave
