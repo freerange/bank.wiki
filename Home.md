@@ -24,7 +24,10 @@ In order to provide a decent online banking experience, we think we need to offe
 
 * Bank - [minimum capital requirement of €5 million](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/banking.aspx)
 * Building Society
-* [[Credit Union]]
+* Credit Union
+  * [[Seting up a Credit Union]]
+  * Collaborate with an existing CU
+  * Take-over an existing CU
 * Friendly Society
 * Are there any others?
 
