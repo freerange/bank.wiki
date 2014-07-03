@@ -14,6 +14,7 @@
 ## Wednesday 2nd July
 
 * CR - Collected some information about the [Co-op's Community Directplus account][].
+* CR - Spoke to the Co-op's credit union relationship manager about credit union current accounts and how some of the credit union software we've seen (from progress.ie and kesho) integrates with the co-ops online banking system.
 * CR - Spoke to ABCUL about their [credit union current accounts].
 * JM - Asked UKCU about Study Groups and Credit Union Current Account
 * JM - Activated London Community CU account and registered and logged in to online banking
