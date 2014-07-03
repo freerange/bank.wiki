@@ -68,6 +68,7 @@ A credit union will be of the "bona fide cooperative" type.
 * Insurance - How much would we expect to pay?
 * Should we consider grants in order to help start the credit union?
 * We're up to section 8.1, policies and procedures.
+* [Treating customers fairly](http://www.fca.org.uk/firms/being-regulated/meeting-your-obligations/fair-treatment-of-customers)
 
 #### Requirements
 
