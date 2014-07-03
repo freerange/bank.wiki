@@ -22,10 +22,11 @@ In order to provide a decent online banking experience, we think we need to offe
 
 ### Accepting deposits
 
-* Bank
+* Bank - [minimum capital requirement of €5 million](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/banking.aspx)
 * Building Society
 * [[Credit Union]]
 * Friendly Society
+* Are there any others?
 
 ### Other
 
