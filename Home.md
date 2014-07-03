@@ -146,8 +146,8 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 
 * [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
 * [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?)
-* [UK Credit Unions](http://www.ukcu.coop/)
-* [Credit Union Development Agency](http://www.netcuda.org.uk/)
+* [UK Credit Unions](http://www.ukcu.coop/) - Dawn Veer (Operations Manager / Company Secretary) has been really helpful replying to our email questions
+* [Credit Union Development Agency](http://www.netcuda.org.uk/) - services include helping with setting up a credit union and [FSA Authorisation](http://www.netcuda.org.uk/cu.html#bottom)
 
 These associations are all able to provide a set of "model rules".
 
