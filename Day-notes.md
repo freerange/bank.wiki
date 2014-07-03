@@ -7,6 +7,7 @@
   * Standing Order Mandate form which allows me to ask my bank to make regular payments *into* my CU account
 * JM - asked UKCU about what current account facilities it's possible for a credit union to offer if they do *not* operate the CU Current Account
   * the answer is not much!
+  * it is possible to offer Prepaid Cards which can be used to withdraw cash from ATM or make a payment in a shop (?)
 * JM - downloaded and filled in London Community CU application form for CU Current Account
   * need to take application form, photo ID and proof of address to one of their 4 branches
 
