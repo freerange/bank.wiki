@@ -267,3 +267,8 @@ banking platform and is centrally administered by ABCUL.
 ## Prepaid cards
 
 * [ALTO Mastercard pre-paid card from Unity Trust Bank](http://www.creditunionawards.com/alto-mastercard-prepaid-card/) - "specifically designed for credit unions"
+
+## [Makeshift](http://makeshift.io/) - Savemates
+
+* [Things we learnt trying, and failing, to build a regulated social savings service](http://writing.makeshift.io/pieces/things-we-learnt-trying-and-failing-to-build-a-regulated-social-savings-service-called-savemates)
+* [Business Plan](https://speakerdeck.com/choosenick/savemates-business-plan)
