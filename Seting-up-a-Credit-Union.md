@@ -66,7 +66,8 @@ A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glos
 
 ### Common bond
 
-[ONS Standard Occupational Classification (SOC) Hierarchy](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/ONS_SOC_hierarchy_view.html)
+* [ONS Standard Occupational Classification (SOC) Hierarchy](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/ONS_SOC_hierarchy_view.html)
+* [IT & Telecoms Professionals](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/data/SingleClass.html?soc=213)
 
 ### Fees and costs
 
