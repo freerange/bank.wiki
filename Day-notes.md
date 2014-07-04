@@ -16,6 +16,9 @@
   * extracted credit-union-specific content into its own page
   * explained what bank-like entities we've considered
 * CR - Registered for BACS transfer functionality from my credit union account to my bank account
+* JM/CR - filled in and sent of the ABCUL study group application form
+  * chose name as "Free Range" so we can hopefully avoid having to fill in FCA/PRA form for permission to use "credit union" in name
+
 
 ## Wednesday 2nd July
 
