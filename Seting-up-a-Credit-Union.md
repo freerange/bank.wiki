@@ -257,3 +257,11 @@ banking platform and is centrally administered by ABCUL.
 * [YubiKey](http://www.yubico.com/products/yubikey-hardware/yubikey/)
 * [OATH](http://www.openauthentication.org/)
 * [Introducing the OATH Toolkit](http://blog.josefsson.org/2011/01/20/introducing-the-oath-toolkit/)
+
+## Credit union consultancy
+
+* [Third Sector - Setting up a Credit Union](http://www.third-sector.co.uk/setting-up-a-credit-union/)
+
+## Prepaid cards
+
+* [ALTO Mastercard pre-paid card from Unity Trust Bank](http://www.creditunionawards.com/alto-mastercard-prepaid-card/) - "specifically designed for credit unions"
