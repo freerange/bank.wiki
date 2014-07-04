@@ -158,7 +158,8 @@ These associations are all able to provide a set of "model rules".
 * [M&S Bank](http://bank.marksandspencer.com/)
 * [Metro Bank](https://www.metrobankonline.co.uk/)
 * [Avuba](https://www.avuba.de/) - "personal banking done right"; based in Berlin
-* [Group London Credit Union study group](https://blog.grouplondon.co.uk/2013/10/15/hello-welcome-to-group-london/)
+* [Group London Credit Union study group](https://blog.grouplondon.co.uk/2013/10/15/hello-welcome-to-group-london/) - nascent credit union "for the benefit of those working outside the PAYE system, predominantly contractors & consultants who are currently significantly disadvantaged by the high street banks"
+* [North London Credit Union](http://www.northlondoncreditunion.com/) - maybe this was the small London-based credit union that Paul Battley mentioned had recently merged with another?
 
 ## Co-operative bank Community directplus
 
