@@ -149,6 +149,17 @@ These associations are all able to provide a set of "model rules".
 * [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
 * [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
 
+## Banks & other financial institutions
+
+* [Co-operative Bank](http://www.co-operativebank.co.uk/)
+  * [Support for Social Enterprises](http://www.co-operativebank.co.uk/aboutus/ourbusiness/ethicalpolicy/social-enterprises)
+    > The Co-operative Bank is the largest provider of banking to the credit union sector, providing facilities to approximately 60% of the movement, and works in partnership with the Association of British Credit Unions Limited to provide a current account and support to its members
+  * Nearest branch - [80 Cornhill, London, EC3V 3NJ; Tel. 020 7626 4953](http://www.co-operative.coop/find-us/?sid=3619444)
+* [Tesco Bank](http://corporate.tescobank.com/)
+* [M&S Bank](http://bank.marksandspencer.com/)
+* [Metro Bank](https://www.metrobankonline.co.uk/)
+* [Avuba](https://www.avuba.de/) - "personal banking done right"; based in Berlin
+
 ## Co-operative bank Community directplus
 
 I phoned the Co-op to ask about their [Co-operatives Directplus][] account but was told that we'd want the [Community Directplus][] account for a credit union.
