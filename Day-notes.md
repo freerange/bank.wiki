@@ -1,3 +1,9 @@
+## Friday 4th July
+
+* CR/JM - Interesting twitter conversation with someone involved in the credit union expansion project
+* CR - Some research into bitcoin/blockchain
+* CR - Research into the banks that offer accounts for credit unions
+
 ## Thursday 3rd July
 
 * JM - received London Community CU "welcome pack"
