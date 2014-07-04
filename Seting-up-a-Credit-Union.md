@@ -208,3 +208,7 @@ banking platform and is centrally administered by ABCUL.
 * We can offer a great online banking experience that focuses on fixing/improving some of the common problems we experience with traditional online banking apps.
 * We can offer our members/everyone access to the source code for the online banking software so that they can potentially fix problems/improve the software themselves.
 * We can appeal to/attract people in the software industry.
+
+## Payment mechanisms
+
+* [Bank of England - Payment & Settlement Systems](http://www.bankofengland.co.uk/markets/Pages/paymentsystems/default.aspx)
