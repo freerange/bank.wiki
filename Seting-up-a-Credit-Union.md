@@ -151,12 +151,12 @@ These associations are all able to provide a set of "model rules".
 
 ## Banks offering accounts for credit unions
 
-* The Co-operative offer their Community directplus account for credit unions[co-op-accounts]
-* Lloyds TSB offer credit union accounts[lloyds-tsb-accounts]
-* HSBC offer a Community Account that offers free banking up to £100,000[hsbc-accounts]
-* Natwest offer a Community Account that offers free banking up to £100,000[natwest-accounts]
-* Nationwide don't appear to offer a suitable current account. They do offer a Treasurers Trust Savings account that's for small clubs, charities and socities but it's operated using a passbook so I'm not sure that'd be suitable.[nationwide-accounts]
-* Barclays say that they offer accounts for clubs, associations and societies but that you have to enquire in a branch to find out more.[barclays-accounts]
+* The [Co-operative][co-op-accounts] offer their Community directplus account for credit unions
+* [Lloyds TSB][lloyds-tsb-accounts] offer credit union accounts.
+* [HSBC][hsbc-accounts] offer a Community Account that offers free banking up to £100,000
+* [Natwest][natwest-accounts] offer a Community Account that offers free banking up to £100,000
+* [Nationwide][nationwide-accounts] don't appear to offer a suitable current account. They do offer a Treasurers Trust Savings account that's for small clubs, charities and societies but it's operated using a passbook so I'm not sure that'd be suitable.
+* [Barclays][barclays-accounts] say that they offer accounts for clubs, associations and societies but that you have to enquire in a branch to find out more.
 
 [co-op-accounts]: http://www.co-operativebank.co.uk/business/community/co-operatives-directplus
 [lloyds-tsb-accounts]: http://www.lloydsbankbusiness.com/accounts/creditunionaccounts.asp
