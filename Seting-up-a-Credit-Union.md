@@ -163,8 +163,6 @@ These associations are all able to provide a set of "model rules".
 
 ## Co-operative bank Community directplus
 
-I phoned the Co-op to ask about their [Co-operatives Directplus][] account but was told that we'd want the [Community Directplus][] account for a credit union.
-
 A Community Directplus account offers:
 
 * Free banking if we have a turnover up to £1,000,000 and annual deposits of up to £100,000.
