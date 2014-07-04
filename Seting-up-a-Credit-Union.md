@@ -251,3 +251,9 @@ banking platform and is centrally administered by ABCUL.
 * [SWIFT](http://www.swift.com/)
 * [LINK](http://www.link.co.uk/)
 * [Cheque and Credit Clearing Company](http://www.chequeandcredit.co.uk/)
+
+## Interesting technology
+
+* [YubiKey](http://www.yubico.com/products/yubikey-hardware/yubikey/)
+* [OATH](http://www.openauthentication.org/)
+* [Introducing the OATH Toolkit](http://blog.josefsson.org/2011/01/20/introducing-the-oath-toolkit/)
