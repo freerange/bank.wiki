@@ -272,3 +272,7 @@ banking platform and is centrally administered by ABCUL.
 
 * [Things we learnt trying, and failing, to build a regulated social savings service](http://writing.makeshift.io/pieces/things-we-learnt-trying-and-failing-to-build-a-regulated-social-savings-service-called-savemates)
 * [Business Plan](https://speakerdeck.com/choosenick/savemates-business-plan)
+
+## HM Treasury consultation
+
+* [Credit unions at 50](https://www.gov.uk/government/consultations/british-credit-unions-at-50-call-for-evidence/call-for-evidence-british-credit-unions-at-50)
