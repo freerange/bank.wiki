@@ -3,6 +3,7 @@
 * CR/JM - Interesting twitter conversation with someone involved in the credit union expansion project
 * CR - Some research into bitcoin/blockchain
 * CR - Research into the banks that offer accounts for credit unions
+* JM - Finished migrating content from the Google Doc to the wiki
 
 ## Thursday 3rd July
 
