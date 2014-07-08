@@ -1,3 +1,7 @@
+## Monday 7th July
+
+* CR/JM - Met with JB to chat about credit unions and his and our plans.
+
 ## Friday 4th July
 
 * CR/JM - Interesting twitter conversation with someone involved in the credit union expansion project
