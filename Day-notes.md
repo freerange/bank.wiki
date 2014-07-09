@@ -1,6 +1,10 @@
+## Wednesday 9th July
+
+* CR - Finished tidying up my notes about the CUEP and adding them to this wiki.
+
 ## Tuesday 8th July
 
-* Spent the day investigating the Credit Union Expansion Project.
+* CR - Spent the day investigating the Credit Union Expansion Project.
 
 ## Monday 7th July
 
