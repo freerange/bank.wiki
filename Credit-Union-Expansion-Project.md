@@ -1,5 +1,3 @@
-# DWP Credit Union Expansion Project
-
 The broad objectives of the Expansion Project are:
 
 > for credit unions to provide financial services and loans to 1 million more customers on lower incomes by 2019 (500K by the end of March 2015), and for participating credit unions to achieve financial sustainability by the end of the project
