@@ -1,3 +1,7 @@
+## Tuesday 8th July
+
+* Spent the day investigating the Credit Union Expansion Project.
+
 ## Monday 7th July
 
 * CR/JM - Met with JB to chat about credit unions and his and our plans.
