@@ -83,6 +83,10 @@ This suggests that an automated lending tool is already speeding up decisions in
 
 > An automated lending tool is already speeding up loan decisions in Project credit unions and CUEP is developing a range of further products and services which will improve the efficiency of credit unions. 
 
+### 20 Jan 2014 - [We Are Prospect announce their involvement in the CUEP][2014-01-20-we-are-prospect].
+
+> At the end of 2013 Prospect joined representatives of the UK’s Credit Unions to present our involvement in an exciting plan to boost the not-for-profit financial organisations sector.
+
 [2012-05-dwp-cuep-feasability-study]: http://www.dwp.gov.uk/docs/credit-union-feasibility-study-report.pdf
 [2012-06-20-abcul-cornerstone-business-plan]: http://www.abcul.org/filegrab/documents/8f710544be853d4c800d74eff425930b
 [2012-06-27-cuep-ministerial-statement]: http://www.parliament.uk/documents/commons-vote-office/June_2012/27-06-12/10.WorkandPensions-CreditUnionExpansionProject.pdf
@@ -99,3 +103,4 @@ This suggests that an automated lending tool is already speeding up decisions in
 [2013-05-08-cuep-contract]: https://online.contractsfinder.businesslink.gov.uk/Common/View%20Notice.aspx?site=1000&lang=en&noticeid=939819&fs=true
 [2013-06-05-third-sector-news]: http://www.third-sector.co.uk/latest-news/
 [2013-12-30-thenews-coop]: http://www.thenews.coop/40359/news/business/credit-unions-hard-work-has-only-just-begun-expansion-sector/#.U7vi7Y20_I8
+[2014-01-20-we-are-prospect]: http://www.weareprospect.com/credit-union-expansion-project-cuep/
