@@ -69,6 +69,10 @@ This contains a link to a redacted copy of the winning CUEP bid submitted by ABC
 
 > This bid is being led by the Association of British Credit Unions (ABCUL). ABCUL is the primary trade association for credit unions. The bidding consortium consists of ABCUL itself, Cornerstone Mutual Services, its service company subsidiary and 82 individual credit unions.
 
+From page 89:
+
+> Outside of the bidding consortium there will be a requirement for further sub-contracts to be put in place between Cornerstone and the actual suppliers of marketing services and IT / systems.
+
 ### 08 May 2013 - [ABCUL press release about 31 credit unions joining][2013-05-08-abcul-pr]
 
 I'm not quite sure how the 31 credit unions mentioned here relates to the 82 that are mentioned in ABCUL's CUEP bid.
