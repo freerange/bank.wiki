@@ -6,6 +6,20 @@
 * Bring the benefits of a lean/agile approach to the financial sector
 * Document our journey to make it possible for other people to follow the same path
 
+## Progress
+
+* [Day 1](http://gofreerange.com/project-credit-union-day-1) 
+* [Day 2](http://gofreerange.com/project-credit-union-day-2) 
+* [Day 3](http://gofreerange.com/project-credit-union-day-3) 
+* [Day 4](http://gofreerange.com/project-credit-union-day-4) 
+* [Day 5](http://gofreerange.com/project-credit-union-day-5) 
+* [Day 6](http://gofreerange.com/project-credit-union-day-6) 
+* [Day 7](http://gofreerange.com/project-credit-union-day-7) 
+* [Day 8](http://gofreerange.com/project-credit-union-day-8) 
+* [Day 9](http://gofreerange.com/project-credit-union-day-9) 
+* [Day 10](http://gofreerange.com/project-credit-union-day-10) 
+* [Day 11](http://gofreerange.com/project-credit-union-day-11) 
+
 ## Reasons to stop
 
 * It's going to take too long
