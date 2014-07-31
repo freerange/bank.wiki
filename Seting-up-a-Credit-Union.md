@@ -228,6 +228,10 @@ banking platform and is centrally administered by ABCUL.
 
 ## Business plan ideas
 
+Credit unions are primarily focussed on helping people save, using those savings to lend money to other members and covering their costs using interest payments on those loans.
+
+We're mainly interested in offering a current account so that we can start building a great online banking experience.
+
 * Credit unions aren't necessarily well understood / looked down upon.
 * We can highlight the difference between traditional opaque banks and transparent credit unions.
 * We can offer a great online banking experience that focuses on fixing/improving some of the common problems we experience with traditional online banking apps.
