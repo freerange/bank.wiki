@@ -27,3 +27,10 @@ According to the FCA and PRA the [definition of accepting deposits](http://fshan
 > (b) it is paid by way of security for the performance of a contract or by way of security in respect of loss which may result from the non-performance of a contract; or
 >
 > (c) without prejudice to sub-paragraph (b), it is paid by way of security for the delivery up or return of any property, whether in a particular state of repair or otherwise.
+
+## Our interpretation
+
+Supposing we offered a service with basic current account functionality with no interest, no overdraft and charging a fee to cover any costs, we reckon:
+
+* we'd only be caught by 5(1)(a) if we offered overdrafts or loans.
+* we'd only be caught by 5(1)(b) if we tried to make a profit.
