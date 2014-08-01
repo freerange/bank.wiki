@@ -28,11 +28,7 @@
 
 ## Banking entities
 
-In order to provide a decent online banking experience, we think we need to offer basic "current account" facilities. This in turn means we need to be able to "accept deposits". According to the FCA and PRA the [definition of accepting deposits](http://fshandbook.info/FS/glossary-html/handbook/Glossary/A?definition=G3) is:
-
-> the regulated activity, specified in article 5 of the Regulated Activities Order (Accepting deposits), which is in summary: accepting deposits if:
-(a) money received by way of deposit is lent to others; or
-(b) any other activity of the person accepting the deposit is financed, wholly or to a material extent, out of the capital of or interest on money received by way of deposit.
+In order to provide a decent online banking experience, we think we need to offer basic "current account" facilities. If we do not offer overdrafts or loans, nor pay any interest, and we charge a fee to cover costs, we hope to avoid being categorised as [accepting deposits][Accepting Deposits] in the eyes of the FCA and the PRA. If you _are_ categorised as _accepting deposits_, we think you need to be one of the following:
 
 ### Accepting deposits
 
