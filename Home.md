@@ -28,7 +28,7 @@
 
 ## Banking entities
 
-In order to provide a decent online banking experience, we think we need to offer basic "current account" facilities. If we do not offer overdrafts or loans, nor pay any interest, and we charge a fee to cover costs, we hope to avoid being categorised as [accepting deposits][Accepting Deposits] in the eyes of the FCA and the PRA. If you _are_ categorised as _accepting deposits_, we think you need to be one of the following:
+In order to provide a decent online banking experience, we think we need to offer basic "current account" facilities. If we do not offer overdrafts or loans, nor pay any interest, and we charge a fee to cover costs, we hope to avoid being categorised as [[accepting deposits|Accepting Deposits]] in the eyes of the FCA and the PRA. If you _are_ categorised as _accepting deposits_, we think you need to be one of the following:
 
 ### Accepting deposits
 
