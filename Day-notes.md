@@ -1,6 +1,11 @@
+## Wednesday 6th August
+
+* CR - Add notes about prepaid card companies.
+* CR - Signed up for a Kalixa Card account to see how it works.
+
 ## Tuesday 5th August
 
-* CR - Investigated Simple (formerly Bank Simple) and moved on to the offerings from pre-paid card companies.
+* CR - Investigated Simple (formerly Bank Simple) and moved on to the offerings from prepaid card companies.
 
 ## Tuesday 22nd July
 
