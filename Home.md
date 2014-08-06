@@ -6,26 +6,6 @@
 * Bring the benefits of a lean/agile approach to the financial sector
 * Document our journey to make it possible for other people to follow the same path
 
-## Progress
-
-* [Day 1](http://gofreerange.com/project-credit-union-day-1) 
-* [Day 2](http://gofreerange.com/project-credit-union-day-2) 
-* [Day 3](http://gofreerange.com/project-credit-union-day-3) 
-* [Day 4](http://gofreerange.com/project-credit-union-day-4) 
-* [Day 5](http://gofreerange.com/project-credit-union-day-5) 
-* [Day 6](http://gofreerange.com/project-credit-union-day-6) 
-* [Day 7](http://gofreerange.com/project-credit-union-day-7) 
-* [Day 8](http://gofreerange.com/project-credit-union-day-8) 
-* [Day 9](http://gofreerange.com/project-credit-union-day-9) 
-* [Day 10](http://gofreerange.com/project-credit-union-day-10) 
-* [Day 11](http://gofreerange.com/project-credit-union-day-11) 
-
-## Reasons to stop
-
-* It's going to take too long
-* It's going to cost too much money
-* It's going to take too much of our time
-
 ## Banking entities
 
 The FCA regulates entities in these [firm types](http://www.fca.org.uk/firms/firm-types). I've listed them all below, but split them into ones that may be relevant and those that are not:
@@ -81,8 +61,29 @@ In order to provide a decent online banking experience, we think we need to offe
 * Assuming we can create a credit union, what banking functionality can we offer (direct debits? faster payments? etc)
 * Understand the real restrictions on setting up a credit union (e.g. does it really need to take two years? do we really need £10k in the bank?)
 
+## Progress
+
+* [Day 1](http://gofreerange.com/project-credit-union-day-1) 
+* [Day 2](http://gofreerange.com/project-credit-union-day-2) 
+* [Day 3](http://gofreerange.com/project-credit-union-day-3) 
+* [Day 4](http://gofreerange.com/project-credit-union-day-4) 
+* [Day 5](http://gofreerange.com/project-credit-union-day-5) 
+* [Day 6](http://gofreerange.com/project-credit-union-day-6) 
+* [Day 7](http://gofreerange.com/project-credit-union-day-7) 
+* [Day 8](http://gofreerange.com/project-credit-union-day-8) 
+* [Day 9](http://gofreerange.com/project-credit-union-day-9) 
+* [Day 10](http://gofreerange.com/project-credit-union-day-10) 
+* [Day 11](http://gofreerange.com/project-credit-union-day-11) 
+
+## Reasons to stop
+
+* It's going to take too long
+* It's going to cost too much money
+* It's going to take too much of our time
+
 ## Other research
 
 * Bank of Dave
   * [Burnley Savings and Loans](https://www.burnleysavingsandloans.co.uk/)
   * [Programmes on Channel 4](http://www.channel4.com/programmes/bank-of-dave/episode-guide)
+
