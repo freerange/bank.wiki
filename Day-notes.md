@@ -1,7 +1,8 @@
 ## Wednesday 6th August
 
-* CR - Add notes about prepaid card companies.
+* CR - Added notes about [prepaid card companies](./Prepaid-card-accounts).
 * CR - Signed up for a Kalixa Card account to see how it works.
+* CR - Added notes about [Simple](./Simple).
 
 ## Tuesday 5th August
 
