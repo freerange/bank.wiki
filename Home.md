@@ -56,11 +56,6 @@ In order to provide a decent online banking experience, we think we need to offe
 * Friendly Society - it's not obvious that they are allowed to operate current accounts
 * [Crowd-funding](http://www.ukcfa.org.uk/) - not specifically mentioned in the FCA list of firm types, but not relevant to what we want to do
 
-## Current goals
-
-* Assuming we can create a credit union, what banking functionality can we offer (direct debits? faster payments? etc)
-* Understand the real restrictions on setting up a credit union (e.g. does it really need to take two years? do we really need £10k in the bank?)
-
 ## Progress
 
 * [Day 1](http://gofreerange.com/project-credit-union-day-1) 
