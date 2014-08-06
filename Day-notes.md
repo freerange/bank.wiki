@@ -1,3 +1,7 @@
+## Tuesday 5th August
+
+* CR - Investigated Simple (formerly Bank Simple) and moved on to the offerings from pre-paid card companies.
+
 ## Tuesday 22nd July
 
 * CR - Spoke to ABCUL about our study group application and the possibility of becoming a supplier to the CUEP. It sounds as though there's no chance of getting involved in CUEP as they've chosen their supplier through a closed tender process. They have said that we can become a study group member and they're going to send the information required to make the transfer.
