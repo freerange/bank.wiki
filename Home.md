@@ -75,10 +75,3 @@ In order to provide a decent online banking experience, we think we need to offe
 * It's going to take too long
 * It's going to cost too much money
 * It's going to take too much of our time
-
-## Other research
-
-* Bank of Dave
-  * [Burnley Savings and Loans](https://www.burnleysavingsandloans.co.uk/)
-  * [Programmes on Channel 4](http://www.channel4.com/programmes/bank-of-dave/episode-guide)
-
