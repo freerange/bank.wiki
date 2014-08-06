@@ -49,6 +49,26 @@ In order to provide a decent online banking experience, we think we need to offe
   * [Burnley Savings and Loans](https://www.burnleysavingsandloans.co.uk/)
   * [Programmes on Channel 4](http://www.channel4.com/programmes/bank-of-dave/episode-guide)
 
+### Firm types as classified by FCA
+
+http://www.fca.org.uk/firms/firm-types
+
+* Consumer credit - offer credit, loans or debt services; includes credit card issuers, credit brokers, payday lenders, log book lenders, peer-to-peer lenders, pawnbrokers, and debt management and debt collection firms.
+* [Mutual societies](http://www.fca.org.uk/firms/firm-types/mutual-societies) - includes co-operative societies, community benefit societies, friendly societies, building societies and credit unions.
+* Banks
+* Financial adviser - offer retail investment products (e.g. life policies, unit trusts, personal pensions); give consumers investment advice.
+* Investment managers & stockbrokers
+* Insurers
+* Building societies - main activity is providing loans that are secured on residential property; also offer other forms of lending and investment, money transmission services and banking and insurance services.
+* Wholesale investment firms
+* Sole advisers
+* Insurance intermediaries
+* [e-Money institutions](http://www.fca.org.uk/firms/firm-types/emoney-institutions) - e-money is electronically (including magnetically) stored monetary value, represented by a claim on the issuer, which is issued on receipt of funds for the purpose of making payment transactions, and which is accepted by a person other than the electronic money issuer; types of e-money include pre-paid cards and electronic pre-paid accounts for use online.
+* Mortgage brokers & home finance lenders
+* [Payment services institutions](http://www.fca.org.uk/firms/firm-types/payment-services-institutions) - providing payment services; includes banks, building societies, e-money issuers, money remitters, non-bank credit card issuers, non-bank merchant acquirers.
+* Asset management
+* Collective investment schemes - can be an Authorised Unit Trust scheme, an Investment Company with Variable Capital, or an Authorised Contractual Scheme.
+
 ## Current goals
 
 * Assuming we can create a credit union, what banking functionality can we offer (direct debits? faster payments? etc)
