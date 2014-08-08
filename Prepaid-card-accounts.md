@@ -7,11 +7,13 @@ Both [Visa][] and [MasterCard][] offer Prepaid cards, although neither of them a
 
 We might need to go through a firm like this to be able to offer prepaid cards to others.
 
+* [Access Prepaid Worldwide][APW]
 * [Advanced Payment Solutions][APS] - Used by Cashplus.
 * [Contis Group?][Contis] - They offer the credEcard but it looks like they might offer advice too?
 * [Wirecard card solutions][] - Used by Card One Banking.
 
 [APS]: http://www.apsgroup.com/who-we-are/infrastructure/programme-management.aspx
+[APW]: http://www.accessprepaidworldwide.com/
 [Contis]: http://www.contisgroup.com/prepaid-cards
 [Wirecard card solutions]: http://www.wirecard-cardsolutions.co.uk/
 
