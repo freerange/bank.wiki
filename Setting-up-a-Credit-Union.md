@@ -164,13 +164,14 @@ These associations are all able to provide a set of "model rules".
 [natwest-accounts]: http://www.business.natwest.com/afb/public/nwb/!ut/p/c5/pZHLkqIwFEC_xQ-wSUKAZBke8pAgb4GNhbajiAg6CsrXj11dNTXdVd29mGR56lade65QCM9_KvtqV16r9lQehUwo5BVNIwhsDQPi6BTYvhsQSGyEGXzy_B--SEUZ2HQRSaEsowgoP0wvhQzgVXR4dPZYj-FhDAZeIxi5fOBGDXgy3L3YHD2XgXj05lEiI24MiMf8DoLtOWa883QbQTKF89nGYDN0D2owebcCXzwGfrByhKJaNy_DpnkBL1SiEBGCCMSUQkqezsWHeVMJjOfOquxJXBdJiD_xT00M8Xv-1uyNf2OfC4XypX8AhPj_qurWL3QICH8N0BzalLNpfeeHdTYqSfs6BGyWsjZgk8nHTlhUCMaSjCCQRSwrwjLMR1Vv-c4wotV9w7fpmFNaX8_uUAbLvVPo2l1dQaUsrdu6d45SedT1JYooG6x0ebr2QUMPzLtow_7YxpmhNZewRenGKrSFm0PLX9O94ec6eDzUyznC7qkX260zeInmZTm4IMVyxqJHOrp2-VI9A6fMfJJMcV5J9pb1nlk7e3e8bX9Pb_aibcQK-q5oJZadpqtkeO7nWW2zfa-NSchgjNVAYYgCpiWmvUhMQrDyt_bQibQFvm4lXnWN_JhfOcgJeCunDm3m2Byrddmcw6Kb7fKmikpzXuZN0eXm8VZ0YXVyHmFpPqKicaq1fAvM6WHH1s3RWwldk_Su5Bjh88bivp38AUILHMU!/dl3/d3/L2dBISEvZ0FBIS9nQSEh/
 [nationwide-accounts]: http://www.nationwide.co.uk/products/savings/treasurers-trust/features-and-benefits
 [barclays-accounts]: http://ask.barclays.co.uk/business/general_info/accounts_for_clubs
+
 ## Banks & other financial institutions
 
 * [Co-operative Bank](http://www.co-operativebank.co.uk/)
   * [Support for Social Enterprises](http://www.co-operativebank.co.uk/aboutus/ourbusiness/ethicalpolicy/social-enterprises): "The Co-operative Bank is the largest provider of banking to the credit union sector, providing facilities to approximately 60% of the movement, and works in partnership with the Association of British Credit Unions Limited to provide a current account and support to its members"
   * Nearest branch - [80 Cornhill, London, EC3V 3NJ; Tel. 020 7626 4953](http://www.co-operative.coop/find-us/?sid=3619444)
 * [Tesco Bank](http://corporate.tescobank.com/)
-* [M&S Bank](http://bank.marksandspencer.com/)
+* [M&S Bank](http://bank.marksandspencer.com/) - A joint venture between HSBC and M&S
 * [Metro Bank](https://www.metrobankonline.co.uk/)
 * [Avuba](https://www.avuba.de/) - "personal banking done right"; based in Berlin
 * [Group London Credit Union study group](https://blog.grouplondon.co.uk/2013/10/15/hello-welcome-to-group-london/) - nascent credit union "for the benefit of those working outside the PAYE system, predominantly contractors & consultants who are currently significantly disadvantaged by the high street banks"
