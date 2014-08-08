@@ -1,5 +1,3 @@
-## Banks & other financial institutions
-
 * [Co-operative Bank](http://www.co-operativebank.co.uk/)
   * [Support for Social Enterprises](http://www.co-operativebank.co.uk/aboutus/ourbusiness/ethicalpolicy/social-enterprises): "The Co-operative Bank is the largest provider of banking to the credit union sector, providing facilities to approximately 60% of the movement, and works in partnership with the Association of British Credit Unions Limited to provide a current account and support to its members"
   * Nearest branch - [80 Cornhill, London, EC3V 3NJ; Tel. 020 7626 4953](http://www.co-operative.coop/find-us/?sid=3619444)
