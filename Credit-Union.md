@@ -119,11 +119,6 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 * UKCU mention their back-office [Conaccess](http://e-cfs.net/content.asp?contentid=608) and front-office [FOCUS](http://e-cfs.net/content.asp?contentid=611) applications.
 * UKCU suggest that these cost £5K+ and £8K+ respectively plus an annual maintenance fee.
 
-# Questions
-
-* Why are some credit unions set-up as limited companies?
-* Why can't we create a new business account and have people pay money into that?
-
 # Credit union associations
 
 * [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
