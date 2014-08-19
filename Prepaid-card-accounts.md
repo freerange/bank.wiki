@@ -30,7 +30,8 @@ We might need to go through a firm like this to be able to offer prepaid cards t
 * Online banking
 * Electronic transfers in
 * Direct debits out
-* APS Financial Ltd (the parent company) have their own sort code - 08-71-99
+* APS Financial Ltd (AFL, the parent company) have their own sort code - 08-71-99
+* [APS/AFL hold a Consumer Credit license and are a "principal member" of MasterCard International Inc](http://www.apsgroup.com/who-we-are/licensing-and-regulatory.aspx)
 * [You appear to get your own account number](http://www.mycashplus.co.uk/cashplus-extras/direct-debit.aspx#how-to-set-up-direct-debits) i.e. like a bank current account
 * Some [terrible reviews on Review Centre](http://www.reviewcentre.com/reviews250501.html)
 
