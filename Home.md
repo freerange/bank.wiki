@@ -52,7 +52,7 @@ In order to provide a decent online banking experience, we think we need to offe
 ### Not worth pursuing
 
 * Bank - [minimum capital requirement of €5 million](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/banking.aspx)
-* Building Society - no obvious advantages over a credit union
+* Building Society - minimum capital requirement of £/€1 million; no obvious advantages over a credit union
 * Friendly Society - it's not obvious that they are allowed to operate current accounts
 * [Crowd-funding](http://www.ukcfa.org.uk/) - not specifically mentioned in the FCA list of firm types, but not relevant to what we want to do
 
