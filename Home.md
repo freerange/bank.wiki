@@ -93,7 +93,7 @@ The FCA [Should I Become a Bank](http://www.fca.org.uk/static/documents/should-i
 * [OATH](http://www.openauthentication.org/)
 * [Introducing the OATH Toolkit](http://blog.josefsson.org/2011/01/20/introducing-the-oath-toolkit/)
 
-# [Makeshift](http://makeshift.io/) - Savemates
+## [Makeshift](http://makeshift.io/) - Savemates
 
 * [Things we learnt trying, and failing, to build a regulated social savings service](http://writing.makeshift.io/pieces/things-we-learnt-trying-and-failing-to-build-a-regulated-social-savings-service-called-savemates)
 * [Business Plan](https://speakerdeck.com/choosenick/savemates-business-plan)
