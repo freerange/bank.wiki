@@ -1,6 +1,6 @@
 ## Application
 
-See [becoming a small EMI](http://www.fca.org.uk/firms/firm-types/emoney-institutions/becoming-a-small-emi)
+See [becoming a small EMI](http://www.fca.org.uk/firms/firm-types/emoney-institutions/becoming-a-small-emi).
 
 ### Application form
 
