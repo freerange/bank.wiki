@@ -50,6 +50,8 @@ We might need to go through a firm like this to be able to offer prepaid cards t
 * £6.95 sign up fee
 * £0 monthly fee
 
+Chris [[signed up for one of these cards|Kalixa pay - prepaid card]].
+
 ### [Virgin Prepaid](http://uk.virginmoney.com/virgin/prepaid-card/) 
 
 * MasterCard
