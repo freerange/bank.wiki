@@ -144,7 +144,7 @@ These associations are all able to provide a set of "model rules".
 [nationwide-accounts]: http://www.nationwide.co.uk/products/savings/treasurers-trust/features-and-benefits
 [barclays-accounts]: http://ask.barclays.co.uk/business/general_info/accounts_for_clubs
 
-### Co-operative bank Community directplus
+### Co-operative bank Community directplus
 
 A Community Directplus account offers:
 
@@ -172,7 +172,7 @@ Should we be interested, the FD online helpline is 08457 616616.
 
 * [Information on ABCUL's site](http://www.abcul.org/filegrab/documents/532aac8787db0de57afedc65795fda62/1the-credit-union-prepaid-card-summary.pdf)
 
-## ABCUL's credit union current accounts
+## ABCUL's credit union current accounts
 
 * I couldn't get full information as we're not a member of ABCUL.
 * They use volume based pricing.
