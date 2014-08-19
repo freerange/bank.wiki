@@ -168,11 +168,11 @@ Should we be interested, the FD online helpline is 08457 616616.
 [business online banking]: http://www.co-operativebank.co.uk/business/businessonlinebanking
 [FD online]: http://www.co-operativebank.co.uk/corporate/daytoday/fdonline
 
-# ABCUL's credit union prepaid cards
+## ABCUL's credit union prepaid cards
 
 * [Information on ABCUL's site](http://www.abcul.org/filegrab/documents/532aac8787db0de57afedc65795fda62/1the-credit-union-prepaid-card-summary.pdf)
 
-# ABCUL's credit union current accounts
+## ABCUL's credit union current accounts
 
 * I couldn't get full information as we're not a member of ABCUL.
 * They use volume based pricing.
@@ -181,7 +181,7 @@ Should we be interested, the FD online helpline is 08457 616616.
 * It might be possible to offer current accounts if we have a lot of capital investment that we can use.
 * It's possible that the [Credit Union expansion project][] might lead to additional current accounts/similar products.
 
-## Links
+### Links
 
 * [ABCUL's credit union current account](http://www.abcul.coop/about/productsservices/cuca)
 * [ABCUL research paper on credit union current accounts, from 2008](http://www.abcul.coop/filegrab/documents/70087e83bc9b10f41468595df4f3c72f/abcul-current-account-report-23-november-final-edited.pdf)
