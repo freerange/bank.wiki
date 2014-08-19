@@ -1,7 +1,3 @@
-# Setting up a Credit Union
-
-## Industrial & Provident Society
-
 Although a credit union is a type of [Industrial & Provident Society](http://en.wikipedia.org/wiki/Industrial_and_provident_society), there is no need to register as an IP&S separately. In general a I&PS must be either a "bona fide cooperative" society or a society acting for the "benefit of the community":
 
 * *Bona fide cooperative* - trades for mutual benefit of members - judged with reference to the co-operative principles
@@ -9,9 +5,7 @@ Although a credit union is a type of [Industrial & Provident Society](http://en.
 
 A credit union will be of the "bona fide cooperative" type.
 
-## Credit Union
-
-### Study group
+## Study group
 
 * Credit union precursor
 * Name the credit union (study group is known as the "XXX credit union study group")
@@ -21,27 +15,27 @@ A credit union will be of the "bona fide cooperative" type.
   * "Firms" telephone number: 0845 606 9966
   * FCA appoints a named contact to work through the process
 
-#### Fees
+### Fees
 
 * UKCU charge a one-off membership fee of £5 for a study group to join them as a "member"
 * ABCUL charge £50
 
-#### Training
+### Training
 
 * UKCU offer training at a rate of £600 per day excluding travel & accommodation
 
-#### Model rules
+### Model rules
 
 * UKCU will supply model rules once you are a member
 
-### Registration/authorisation
+## Registration/authorisation
 
 * [New Firm Authorisation - Credit Union Applications (PRA)](http://www.bankofengland.co.uk/pra/Pages/authorisations/newfirm/creditunion.aspx)
 * [Registering if you are a credit union (FCA)](http://www.fca.org.uk/firms/firm-types/mutual-societies/credit-unions)
 * [Do I need to be authorised](http://www.fca.org.uk/firms/about-authorisation/do-i-need-to-be-authorised)
 * [Credit unions - Supervision (PRA)](http://www.bankofengland.co.uk/pra/Pages/supervision/creditunions/default.aspx)
 
-#### Questions/comments about the application form
+### Questions/comments about the application form
 
 * What is an applicant firm?
 * How much would an accountant/auditor cost?
@@ -54,28 +48,28 @@ A credit union will be of the "bona fide cooperative" type.
 * We're up to section 8.1, policies and procedures.
 * Treating customers fairly - [FCA](http://www.fca.org.uk/firms/being-regulated/meeting-your-obligations/fair-treatment-of-customers) and [FSA](http://www.fsa.gov.uk/smallfirms/tcf/index.shtml)
 
-#### Requirements
+### Requirements
 
 * Minimum of 21 like minded people
 * [Minimum initial capital](http://fshandbook.info/FS/html/handbook/CREDS/5/3) of £10K - this needs to be in 
 the form of grants or donations, it can't include members deposits.
 
-### Difference between v1 and v2
+## Difference between v1 and v2
 
 A [version 1 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1245) can only lend up to £15K per member, but a [version 2 credit union](http://fshandbook.info/FS/glossary-html/handbook/Glossary/V?definition=G1246) has no such restriction.
 
-### Common bond
+## Common bond
 
 * [ONS Standard Occupational Classification (SOC) Hierarchy](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/ONS_SOC_hierarchy_view.html)
 * [IT & Telecoms Professionals](http://www.neighbourhood.statistics.gov.uk/HTMLDocs/dev3/data/SingleClass.html?soc=213)
 
-### Fees and costs
+## Fees and costs
 
-#### Initial
+### Initial
 
 [New credit union authorisation fees](http://fshandbook.info/FS/html/handbook/FEES/3/Annex1) - £300 for a v1 credit union; £1,800 for v2 credit union.
 
-#### Recurring
+### Recurring
 
 The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates:
 
@@ -87,20 +81,20 @@ The FCA provides a [Fee Calculator](http://feecalc.fsa.gov.uk/) which calculates
 
 There seems to be a "first year" discount and I think you only pay pro-rata if you join part way through a financial year. It's quite hard to get a feel for the kind of fees that a very small credit union would pay, but it looks as if the absolute minimum would be in the order of £200.
 
-##### Fidelity bond insurance
+#### Fidelity bond insurance
 
 This [type of insurance](http://en.wikipedia.org/wiki/Fidelity_bond) covers losses caused by dishonest employees. UKCU offer a policy and suggest that the minimum annual premium would be about £183.
 
-##### Data protection registration
+#### Data protection registration
 
 The [cost of your data protection registration](http://ico.org.uk/for_organisations/data_protection/registration/cost) depends on your size and turnover, but for most businesses it costs £35. You'll only need to pay £500 if you have: a turnover of £25.9M and more than 249 members of staff or if you are a public authority with more than 249 members of staff.
 
-##### Trade association
+#### Trade association
 
 * UKCU fees charge 75p per quarter per £1000 of shares and 25p per quarter per £1000 of loans.
 * Other trade bodies charge fees *per member*.
 
-### Software providers
+## Software providers
 
 [Progress Credit Union Centre](http://progress.ie/)
 
@@ -125,12 +119,12 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 * UKCU mention their back-office [Conaccess](http://e-cfs.net/content.asp?contentid=608) and front-office [FOCUS](http://e-cfs.net/content.asp?contentid=611) applications.
 * UKCU suggest that these cost £5K+ and £8K+ respectively plus an annual maintenance fee.
 
-## Questions
+# Questions
 
 * Why are some credit unions set-up as limited companies?
 * Why can't we create a new business account and have people pay money into that?
 
-## Credit union associations
+# Credit union associations
 
 * [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
 * [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?)
@@ -139,7 +133,7 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 
 These associations are all able to provide a set of "model rules".
 
-## Government websites
+# Government websites
 
 * [Bank of England](http://www.bankofengland.co.uk/)
 * [Financial Conduct Authority](http://www.fca.org.uk/)
@@ -149,7 +143,7 @@ These associations are all able to provide a set of "model rules".
 * [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
 * [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
 
-## Banks offering accounts for credit unions
+# Banks offering accounts for credit unions
 
 * The [Co-operative][co-op-accounts] offer their Community directplus account for credit unions
 * [Lloyds TSB][lloyds-tsb-accounts] offer credit union accounts.
@@ -165,7 +159,7 @@ These associations are all able to provide a set of "model rules".
 [nationwide-accounts]: http://www.nationwide.co.uk/products/savings/treasurers-trust/features-and-benefits
 [barclays-accounts]: http://ask.barclays.co.uk/business/general_info/accounts_for_clubs
 
-## Co-operative bank Community directplus
+# Co-operative bank Community directplus
 
 A Community Directplus account offers:
 
@@ -189,11 +183,11 @@ Should we be interested, the FD online helpline is 08457 616616.
 [business online banking]: http://www.co-operativebank.co.uk/business/businessonlinebanking
 [FD online]: http://www.co-operativebank.co.uk/corporate/daytoday/fdonline
 
-## ABCUL's credit union prepaid cards
+# ABCUL's credit union prepaid cards
 
 * [Information on ABCUL's site](http://www.abcul.org/filegrab/documents/532aac8787db0de57afedc65795fda62/1the-credit-union-prepaid-card-summary.pdf)
 
-## ABCUL's credit union current accounts
+# ABCUL's credit union current accounts
 
 * I couldn't get full information as we're not a member of ABCUL.
 * They use volume based pricing.
@@ -202,7 +196,7 @@ Should we be interested, the FD online helpline is 08457 616616.
 * It might be possible to offer current accounts if we have a lot of capital investment that we can use.
 * It's possible that the [Credit Union expansion project][] might lead to additional current accounts/similar products.
 
-### Links
+## Links
 
 * [ABCUL's credit union current account](http://www.abcul.coop/about/productsservices/cuca)
 * [ABCUL research paper on credit union current accounts, from 2008](http://www.abcul.coop/filegrab/documents/70087e83bc9b10f41468595df4f3c72f/abcul-current-account-report-23-november-final-edited.pdf)
@@ -215,7 +209,7 @@ banking platform and is centrally administered by ABCUL.
 
 [Credit Union expansion project]: https://www.gov.uk/government/news/credit-union-38-million-expansion-deal-signed
 
-## Business plan ideas
+# Business plan ideas
 
 Credit unions are primarily focussed on helping people save, using those savings to lend money to other members and covering their costs using interest payments on those loans.
 
@@ -227,25 +221,25 @@ We're mainly interested in offering a current account so that we can start build
 * We can offer our members/everyone access to the source code for the online banking software so that they can potentially fix problems/improve the software themselves.
 * We can appeal to/attract people in the software industry.
 
-## Interesting technology
+# Interesting technology
 
 * [YubiKey](http://www.yubico.com/products/yubikey-hardware/yubikey/)
 * [OATH](http://www.openauthentication.org/)
 * [Introducing the OATH Toolkit](http://blog.josefsson.org/2011/01/20/introducing-the-oath-toolkit/)
 
-## Credit union consultancy
+# Credit union consultancy
 
 * [Third Sector - Setting up a Credit Union](http://www.third-sector.co.uk/setting-up-a-credit-union/)
 
-## Prepaid cards
+# Prepaid cards
 
 * [ALTO Mastercard pre-paid card from Unity Trust Bank](http://www.creditunionawards.com/alto-mastercard-prepaid-card/) - "specifically designed for credit unions"
 
-## [Makeshift](http://makeshift.io/) - Savemates
+# [Makeshift](http://makeshift.io/) - Savemates
 
 * [Things we learnt trying, and failing, to build a regulated social savings service](http://writing.makeshift.io/pieces/things-we-learnt-trying-and-failing-to-build-a-regulated-social-savings-service-called-savemates)
 * [Business Plan](https://speakerdeck.com/choosenick/savemates-business-plan)
 
-## HM Treasury consultation
+# HM Treasury consultation
 
 * [Credit unions at 50](https://www.gov.uk/government/consultations/british-credit-unions-at-50-call-for-evidence/call-for-evidence-british-credit-unions-at-50)

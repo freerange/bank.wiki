@@ -44,8 +44,7 @@ In order to provide a decent online banking experience, we think we need to offe
 
 The FCA [Should I Become a Bank](http://www.fca.org.uk/static/documents/should-i-become-a-bank.pdf) flowchart is useful in deciding what kind of institution might be suitable for our purposes.
 
-* Credit Union
-  * [[Setting up a Credit Union]]
+* [[Credit Union]]
   * Collaborate with an existing CU
   * Take-over an existing CU
 * [[e-Money Institutions|Electronic Money Institutions]]
