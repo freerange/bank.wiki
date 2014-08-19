@@ -2,6 +2,8 @@
 
 See [becoming a small EMI](http://www.fca.org.uk/firms/firm-types/emoney-institutions/becoming-a-small-emi).
 
+A number of firms offering [[Prepaid card accounts]] seem to operate as EMIs (e.g. Cashplus). Our understanding is that these do _not_ count as [[accepting deposits|Accepting Deposits]], because customers are _purchasing_ e-money and not just handing their money over temporarily to the institution for safe-keeping.
+
 ### Application form
 
 1. Contact details
