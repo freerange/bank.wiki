@@ -144,7 +144,7 @@ These associations are all able to provide a set of "model rules".
 [nationwide-accounts]: http://www.nationwide.co.uk/products/savings/treasurers-trust/features-and-benefits
 [barclays-accounts]: http://ask.barclays.co.uk/business/general_info/accounts_for_clubs
 
-## Co-operative bank Community directplus
+### Co-operative bank Community directplus
 
 A Community Directplus account offers:
 
