@@ -46,8 +46,8 @@ In order to provide a decent online banking experience, we think we need to offe
   * [[Setting up a Credit Union]]
   * Collaborate with an existing CU
   * Take-over an existing CU
-* [[e-Money institutions|Electronic Money Institutions]]
-* Payment services institutions - in particluar [becoming a small PI](http://www.fca.org.uk/firms/firm-types/payment-services-institutions/Small-payment-institution)
+* [[e-Money Institutions|Electronic Money Institutions]]
+* [[Payment Services Institutions]]
 
 ### Not worth pursuing
 
