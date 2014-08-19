@@ -119,7 +119,7 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 * UKCU mention their back-office [Conaccess](http://e-cfs.net/content.asp?contentid=608) and front-office [FOCUS](http://e-cfs.net/content.asp?contentid=611) applications.
 * UKCU suggest that these cost £5K+ and £8K+ respectively plus an annual maintenance fee.
 
-# Credit union associations
+## Credit union associations
 
 * [Association of British Credit Unions Ltd](http://www.abcul.org/) - biggest national credit union association; represents UK credit unions internationally in the [World Council of Credit Unions](http://www.woccu.org/)
 * [ACE Credit Union Services](http://www.acecus.org/) - alternative to ABCUL; charging structure sounds more suitable for smaller credit unions (?)
@@ -128,17 +128,7 @@ The [cost of your data protection registration](http://ico.org.uk/for_organisati
 
 These associations are all able to provide a set of "model rules".
 
-# Government websites
-
-* [Bank of England](http://www.bankofengland.co.uk/)
-* [Financial Conduct Authority](http://www.fca.org.uk/)
-* [Prudential Regulation Authority](http://www.bankofengland.co.uk/pra/)
-* [Money Advice Service](https://www.moneyadviceservice.org.uk/)
-* [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
-* [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
-* [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
-
-# Banks offering accounts for credit unions
+## Banks offering accounts for credit unions
 
 * The [Co-operative][co-op-accounts] offer their Community directplus account for credit unions
 * [Lloyds TSB][lloyds-tsb-accounts] offer credit union accounts.
@@ -154,7 +144,7 @@ These associations are all able to provide a set of "model rules".
 [nationwide-accounts]: http://www.nationwide.co.uk/products/savings/treasurers-trust/features-and-benefits
 [barclays-accounts]: http://ask.barclays.co.uk/business/general_info/accounts_for_clubs
 
-# Co-operative bank Community directplus
+## Co-operative bank Community directplus
 
 A Community Directplus account offers:
 
@@ -204,7 +194,7 @@ banking platform and is centrally administered by ABCUL.
 
 [Credit Union expansion project]: https://www.gov.uk/government/news/credit-union-38-million-expansion-deal-signed
 
-# Business plan ideas
+## Business plan ideas
 
 Credit unions are primarily focussed on helping people save, using those savings to lend money to other members and covering their costs using interest payments on those loans.
 
@@ -216,25 +206,14 @@ We're mainly interested in offering a current account so that we can start build
 * We can offer our members/everyone access to the source code for the online banking software so that they can potentially fix problems/improve the software themselves.
 * We can appeal to/attract people in the software industry.
 
-# Interesting technology
-
-* [YubiKey](http://www.yubico.com/products/yubikey-hardware/yubikey/)
-* [OATH](http://www.openauthentication.org/)
-* [Introducing the OATH Toolkit](http://blog.josefsson.org/2011/01/20/introducing-the-oath-toolkit/)
-
-# Credit union consultancy
+## Credit union consultancy
 
 * [Third Sector - Setting up a Credit Union](http://www.third-sector.co.uk/setting-up-a-credit-union/)
 
-# Prepaid cards
+## Prepaid cards
 
 * [ALTO Mastercard pre-paid card from Unity Trust Bank](http://www.creditunionawards.com/alto-mastercard-prepaid-card/) - "specifically designed for credit unions"
 
-# [Makeshift](http://makeshift.io/) - Savemates
-
-* [Things we learnt trying, and failing, to build a regulated social savings service](http://writing.makeshift.io/pieces/things-we-learnt-trying-and-failing-to-build-a-regulated-social-savings-service-called-savemates)
-* [Business Plan](https://speakerdeck.com/choosenick/savemates-business-plan)
-
-# HM Treasury consultation
+## HM Treasury consultation
 
 * [Credit unions at 50](https://www.gov.uk/government/consultations/british-credit-unions-at-50-call-for-evidence/call-for-evidence-british-credit-unions-at-50)

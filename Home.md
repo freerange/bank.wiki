@@ -76,3 +76,24 @@ The FCA [Should I Become a Bank](http://www.fca.org.uk/static/documents/should-i
 * It's going to take too long
 * It's going to cost too much money
 * It's going to take too much of our time
+
+## Government websites
+
+* [Bank of England](http://www.bankofengland.co.uk/)
+* [Financial Conduct Authority](http://www.fca.org.uk/)
+* [Prudential Regulation Authority](http://www.bankofengland.co.uk/pra/)
+* [Money Advice Service](https://www.moneyadviceservice.org.uk/)
+* [Financial Services Compensation Scheme](http://www.fscs.org.uk/)
+* [Financial Ombudsman Service](http://www.financial-ombudsman.org.uk/) - setup by parliament to sort out individual complaints that consumers and financial businesses aren't able to resolve themselves
+* [Mutuals Public Register](https://mutuals.fsa.gov.uk/) - definitive (?) search (but no list of) UK mutuals
+
+## Interesting technology
+
+* [YubiKey](http://www.yubico.com/products/yubikey-hardware/yubikey/)
+* [OATH](http://www.openauthentication.org/)
+* [Introducing the OATH Toolkit](http://blog.josefsson.org/2011/01/20/introducing-the-oath-toolkit/)
+
+# [Makeshift](http://makeshift.io/) - Savemates
+
+* [Things we learnt trying, and failing, to build a regulated social savings service](http://writing.makeshift.io/pieces/things-we-learnt-trying-and-failing-to-build-a-regulated-social-savings-service-called-savemates)
+* [Business Plan](https://speakerdeck.com/choosenick/savemates-business-plan)
