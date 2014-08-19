@@ -26,7 +26,7 @@ We might need to go through a firm like this to be able to offer prepaid cards t
 
 ### [Cashplus prepaid Gold MasterCard](http://www.mycashplus.co.uk/)
 
-* Authorised by FCA under Electronic Money Regulations 2011
+* Authorised by FCA under Electronic Money Regulations 2011 (i.e. it is an [[EMI|Electronic Money Institutions]])
 * Online banking
 * Electronic transfers in
 * Direct debits out
