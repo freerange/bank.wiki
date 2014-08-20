@@ -14,7 +14,8 @@
 
 ## Payments
 
-* Contactless payments appear almost immediately in my Kalixa Statement.
+* Contactless payments appear almost immediately in my Kalixa statement (I tried Pret and Salad Junction).
+* Chip and PIN payments appear almost immediately in my Kalixa statement (I tried POD).
 
 ## Loading money to my Kalixa account
 
@@ -23,5 +24,4 @@
 
 ## Questions
 
-* Do Chip and pin payments also appear almost immediately?
 * Do Cash withdrawals appear almost immediately?
