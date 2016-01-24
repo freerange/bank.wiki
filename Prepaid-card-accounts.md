@@ -3,6 +3,12 @@ Both [Visa][] and [MasterCard][] offer Prepaid cards, although neither of them a
 [MasterCard]: http://www.mastercard.co.uk/prepaid-card.html
 [Visa]: http://www.visa.co.uk/products/visa-card-payments/visa-prepaid
 
+## ABCUL
+
+ABCUL offers a [Credit Union Prepaid Card](http://www.abcul.org/media-and-research/news/view/230).
+
+[More details about this card](http://www.abcul.coop/members-area/prepaid-card) and its fees can be found within the ABCUL Members Area (login required).
+
 ## Firms offering help with issuing prepaid cards
 
 We might need to go through a firm like this to be able to offer prepaid cards to others.
