@@ -91,6 +91,12 @@ This suggests that an automated lending tool is already speeding up decisions in
 
 > At the end of 2013 Prospect joined representatives of the UK’s Credit Unions to present our involvement in an exciting plan to boost the not-for-profit financial organisations sector.
 
+### 04 Sep 2017 - [ABCUL halts credit union migration to new core platform][2017-09-04-bankingtech-article]
+
+> Following the discussions with the DWP and Cornerstone's board meeting held on 29 August, it has been agreed "to continue working with the DWP to develop plans for stabilising the three live credit unions – Voyager Alliance, East London and RetailCURe", according to an Abcul letter to its members seen by Banking Technology.
+> 
+> "We will, however, be halting the migration of any further credit unions onto the platform until we have achieved this stabilisation," it goes on to say.
+
 [2012-05-dwp-cuep-feasability-study]: http://www.dwp.gov.uk/docs/credit-union-feasibility-study-report.pdf
 [2012-06-20-abcul-cornerstone-business-plan]: http://www.abcul.org/filegrab/documents/8f710544be853d4c800d74eff425930b
 [2012-06-27-cuep-ministerial-statement]: http://www.parliament.uk/documents/commons-vote-office/June_2012/27-06-12/10.WorkandPensions-CreditUnionExpansionProject.pdf
@@ -108,3 +114,4 @@ This suggests that an automated lending tool is already speeding up decisions in
 [2013-06-05-third-sector-news]: http://www.third-sector.co.uk/latest-news/
 [2013-12-30-thenews-coop]: http://www.thenews.coop/40359/news/business/credit-unions-hard-work-has-only-just-begun-expansion-sector/#.U7vi7Y20_I8
 [2014-01-20-we-are-prospect]: http://www.weareprospect.com/credit-union-expansion-project-cuep/
+[2017-09-04-bankingtech-article]: https://www.bankingtech.com/2017/09/abcul-halts-credit-union-migration-to-new-core-platform/
